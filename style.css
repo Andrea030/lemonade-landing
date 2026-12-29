@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+:root {
+    --color-bg: #fff7e1;
+    --color-text: #ffd54f;
+    --color-accent: #a3b454;
+    --color-accent-soft: #ffe8A1;
+    --color-accent-dark: #ffb366;
+}
+
+.sigmar-regular {
+    font-family: "Sigmar", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.carlito-regular {
+    font-family: "Carlito", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.carlito-bold {
+    font-family: "Carlito", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.carlito-regular-italic {
+    font-family: "Carlito", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.carlito-bold-italic {
+    font-family: "Carlito", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+/* HEADER AND NAVIGATION BAR */
+
+header {
+    /* pone los elementos uno al lado de otro*/
+    display: flex;
+    justify-content: space-between; /* pone los elementos a los extremos */
+    align-items: center;
+}
+
+header ul {
+    /* pone los UL uno al lado del otro*/
+    display: flex;
+    /* unidad relativa al tamaño de la letra raíz */
+    gap: 1.5rem;
+    list-style: none; /* quita los puntos de la lista */
+
+}
+
+/* HERO SECTION */
+
+.hero {
+    position: relative; /* referencia para posicionar la imagen */
+    min-height: 600px; /* altura mínima de la sección */
+    
+    display: flex; /* pone los elementos uno al lado de otro */
+    flex-direction: column; /* pone los elementos uno debajo del otro */
+    justify-content: center; /* centra los elementos horizontalmente */
+    align-items: center; /* centra los elementos verticalmente */
+}
+
+.hero-tittle {
+    font-family: "Sigmar", sans-serif;
+    /* clamp(min, preferred, max), el tamaño de ajusta a la pantalla */
+    font-size: clamp(3rem, 10vw, 9rem);
+    color: var(--color-text);
+
+    position: relative; /* referencia para posicionar la imagen */
+    z-index: 1;
+    text-align: center; /* centra el texto */
+}
+
+.hero-description {
+    font-family: "Carlito", sans-serif;
+    font-size: 1.2rem;
+    color: black;
+
+    max-width: 600px; /* ancho máximo del texto */
+    text-align: center;
+
+    position: relative; /* referencia para posicionar la imagen */
+    z-index: 3; /* pone el texto delante de la imagen */
+}
+
+.hero-image{
+    width: clamp(180px, 25vw, 350px);
+
+    position: absolute; /* posiciona la imagen respecto al contenedor */
+    top: 50%; /* centra la imagen verticalmente */
+    left: 50%; /* centra la imagen horizontalmente */
+
+    transform: translate(-50%, -50%); /* centra la imagen respecto a su propio tamaño */
+
+    z-index: 2; /* pone la imagen delante del texto */
+}
