@@ -21,34 +21,17 @@ img {
     --color-accent-dark: #ffb366;
 }
 
-.sigmar-regular {
-    font-family: "Sigmar", sans-serif;
+.bowlby-one-sc-regular {
+    font-family: "Bowlby One SC", sans-serif;
     font-weight: 400;
     font-style: normal;
 }
+
 
 .carlito-regular {
     font-family: "Carlito", sans-serif;
     font-weight: 400;
     font-style: normal;
-}
-
-.carlito-bold {
-    font-family: "Carlito", sans-serif;
-    font-weight: 700;
-    font-style: normal;
-}
-
-.carlito-regular-italic {
-    font-family: "Carlito", sans-serif;
-    font-weight: 400;
-    font-style: italic;
-}
-
-.carlito-bold-italic {
-    font-family: "Carlito", sans-serif;
-    font-weight: 700;
-    font-style: italic;
 }
 
 /* HEADER AND NAVIGATION BAR */
@@ -77,14 +60,14 @@ header ul {
     
     display: flex; /* pone los elementos uno al lado de otro */
     flex-direction: column; /* pone los elementos uno debajo del otro */
-    justify-content: center; /* centra los elementos horizontalmente */
-    align-items: center; /* centra los elementos verticalmente */
+    justify-content: center; /* centra en el eje principal */
+    align-items: center; /* centra en el eje transversal */
 }
 
-.hero-tittle {
-    font-family: "Sigmar", sans-serif;
+.hero-title {
+    font-family: "Bowlby One SC", sans-serif;
     /* clamp(min, preferred, max), el tamaño de ajusta a la pantalla */
-    font-size: clamp(3rem, 10vw, 9rem);
+    font-size: clamp(5rem, 12vw, 11rem);
     color: var(--color-text);
 
     position: relative; /* referencia para posicionar la imagen */
